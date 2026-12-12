@@ -1,6 +1,6 @@
 ## Hi there !👋
 
-I'm Mirza, a computer science graduate based in Malaysia.
+I'm Mirza, a computer science graduate based in Sarawak, Malaysia.
 
 I love exploring different areas of technology, aspiring to be jack of all trades in Computer Science.
 
